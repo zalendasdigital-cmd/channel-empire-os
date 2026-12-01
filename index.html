@@ -1102,6 +1102,7 @@ const SHORT_PLATFORMS=[
  ['yt_shorts','YouTube Shorts'],
  ['tiktok','TikTok'],
  ['pinterest','Pinterest'],
+ ['threads','Threads'],
  ['snapchat','Snapchat'],
  ['facebook','Facebook'],
  ['instagram','Instagram']
@@ -1377,6 +1378,8 @@ function renderCentralPage(){
    if (key === 'tiktok') return arr.some(p=>p.includes('tik'));
    if (key === 'instagram') return arr.some(p=>p.includes('insta'));
    if (key === 'facebook') return arr.some(p=>p.includes('face'));
+   if (key === 'threads') return arr.some(p=>p.includes('thread'));
+   if (key === 'pinterest') return arr.some(p=>p.includes('pinter'));
    if (key === 'clipador') return arr.some(p=>p.includes('clip')) || String(x.type||'').toLowerCase().includes('clip');
    if (key === 'yt_shorts') return arr.some(p=>p.includes('short') || p.includes('youtube'));
    return false;
@@ -1425,10 +1428,12 @@ function renderCentralPage(){
 
  const SHORT_NETS = [
    ['tiktok','TikTok'],
-   ['clipador','Clipador'],
    ['yt_shorts','YT Shorts'],
    ['instagram','Instagram'],
-   ['facebook','Facebook']
+   ['facebook','Facebook'],
+   ['threads','Threads'],
+   ['pinterest','Pinterest'],
+   ['clipador','Clipador']
  ];
 
  return `
@@ -1495,7 +1500,8 @@ function renderCentralPage(){
    <div class="plat-grid" style="margin-top:14px">
     ${SHORT_NETS.map(([k,label])=>{
      const cnt = allShorts.filter(x=>shortHasPlatform(x,k)).length;
-     return `<div class="plat-card"><span>${k==='yt_shorts'?badge('YT Shorts','red'):socialBadge(k)}</span><strong class="num" style="margin-top:6px">${cnt}</strong></div>`;
+     const chip = k==='yt_shorts'?badge('YT Shorts','red'):(k==='threads'?badge('Threads','gray'):(k==='pinterest'?badge('Pinterest','red'):socialBadge(k)));
+     return `<div class="plat-card"><span>${chip}</span><strong class="num" style="margin-top:6px">${cnt}</strong></div>`;
     }).join('')}
    </div>
 
