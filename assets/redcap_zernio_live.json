@@ -1,0 +1,559 @@
+{
+  "synced_at": "2026-11-23 17:35:07 BRT",
+  "zernio_plan": {
+    "name": "Zernio LTD",
+    "limit": 50,
+    "connected": 31,
+    "available": 19
+  },
+  "redcap_channels": [
+    {
+      "id": "redcap-days",
+      "code": "REDCAP-D",
+      "name": "Redcap Days",
+      "handle": "@redcap.days",
+      "project": "RedCap",
+      "type": "shorts",
+      "platforms": [
+        "tiktok",
+        "facebook"
+      ],
+      "status": "monetizado",
+      "color": "#e0261c",
+      "url": "https://www.tiktok.com/@redcap.days",
+      "notes": "Série sobrevivência zumbi V4.0 3D Toon (>65s · 3 Loops · 3/dia Sex-Dom)"
+    }
+  ],
+  "zernio_accounts": {
+    "tiktok": [
+      {
+        "platform": "tiktok",
+        "username": "anne.schutz2",
+        "id": "6a25e1452b2567671a1a5e84"
+      },
+      {
+        "platform": "tiktok",
+        "username": "emma.bernard459",
+        "id": "6a25e1da2b2567671a1a645b"
+      },
+      {
+        "platform": "tiktok",
+        "username": "louise.petit70",
+        "id": "6a25e2ef2b2567671a1a6e03"
+      },
+      {
+        "platform": "tiktok",
+        "username": "camille.leroy10",
+        "id": "6a25e34b2b2567671a1a7113"
+      },
+      {
+        "platform": "tiktok",
+        "username": "jade.moreau20",
+        "id": "6a25e39b2b2567671a1a745e"
+      },
+      {
+        "platform": "tiktok",
+        "username": "luna.hoffmann02",
+        "id": "6a25e6602b2567671a1ab9dd"
+      },
+      {
+        "platform": "tiktok",
+        "username": "anna.muller681",
+        "id": "6a25e6e22b2567671a1ade09"
+      },
+      {
+        "platform": "tiktok",
+        "username": "tim.jo7",
+        "id": "6a25e7422b2567671a1ae355"
+      },
+      {
+        "platform": "tiktok",
+        "username": "zu.hoff",
+        "id": "6a25e7612b2567671a1aef07"
+      },
+      {
+        "platform": "tiktok",
+        "username": "zouzaeankud",
+        "id": "6a25e7b52b2567671a1af284"
+      },
+      {
+        "platform": "tiktok",
+        "username": "allanis.milk",
+        "id": "6a25eb452b2567671a1b1e18"
+      },
+      {
+        "platform": "tiktok",
+        "username": "kiara.zain",
+        "id": "6a25eb692b2567671a1b1f7c"
+      },
+      {
+        "platform": "tiktok",
+        "username": "suy.bilman",
+        "id": "6a25eb832b2567671a1b2083"
+      },
+      {
+        "platform": "tiktok",
+        "username": "nick.milla7",
+        "id": "6a25ebd72b2567671a1b234f"
+      },
+      {
+        "platform": "tiktok",
+        "username": "louise.muller632",
+        "id": "6a25ec052b2567671a1b2512"
+      },
+      {
+        "platform": "tiktok",
+        "username": "redcap.days",
+        "id": "6afbd169edcf9c5b6eb77a60"
+      }
+    ],
+    "facebook": [
+      {
+        "platform": "facebook",
+        "username": "vitalmandaily",
+        "id": "6a3a12635f7d1751ab58fbf4"
+      },
+      {
+        "platform": "facebook",
+        "username": "silveryearsmen",
+        "id": "6a3a13515f7d1751ab590411"
+      },
+      {
+        "platform": "facebook",
+        "username": "ryankingsleyvale",
+        "id": "6a3a13c25f7d1751ab590874"
+      },
+      {
+        "platform": "facebook",
+        "username": "unbreakable50plus",
+        "id": "6a3a13fd5f7d1751ab590a18"
+      },
+      {
+        "platform": "facebook",
+        "username": "vitalbalance50plus",
+        "id": "6a3a14505f7d1751ab590d12"
+      },
+      {
+        "platform": "facebook",
+        "username": "betterwellnesstoday",
+        "id": "6a3a16165f7d1751ab591c65"
+      },
+      {
+        "platform": "facebook",
+        "username": "SugarfreeOver50",
+        "id": "6a3a1a975f7d1751ab5947a6"
+      },
+      {
+        "platform": "facebook",
+        "username": "HealthyGrandma365",
+        "id": "6a3a1e245f7d1751ab5a0c2a"
+      },
+      {
+        "platform": "facebook",
+        "username": "BalancedBloodOver50",
+        "id": "6a3a1eef5f7d1751ab5a15f5"
+      },
+      {
+        "platform": "facebook",
+        "username": "NaturalGlucoseFix",
+        "id": "6a3a215a5f7d1751ab5a2592"
+      },
+      {
+        "platform": "facebook",
+        "username": "RealResultsOver50",
+        "id": "6a3a23315f7d1751ab5a3218"
+      },
+      {
+        "platform": "facebook",
+        "username": "SweetFreedomOver50",
+        "id": "6a3a251e5f7d1751ab5a3f73"
+      },
+      {
+        "platform": "facebook",
+        "username": "GlucoseWellnessDaily",
+        "id": "6a3a26c65f7d1751ab5a4bd5"
+      },
+      {
+        "platform": "facebook",
+        "username": "HolyOilMD",
+        "id": "6a3a28375f7d1751ab5a550b"
+      },
+      {
+        "platform": "facebook",
+        "username": "SecondChanceHealth",
+        "id": "6a3a29cd5f7d1751ab5a62ee"
+      }
+    ],
+    "youtube": []
+  },
+  "short_calendar_items": [
+    {
+      "id": "rcd-2026-11-19-2055",
+      "channel_code": "REDCAP-D",
+      "channel_name": "Redcap Days",
+      "handle": "@redcap.days",
+      "date": "2026-11-19",
+      "time": "20:55",
+      "title": "Day 1 Trapped Inside a 24-Hour Pharmacy — Part 1",
+      "status": "postado",
+      "platform": "TikTok",
+      "zernio_post_id": "6aff486fc4c9f7a9b28f78d9",
+      "local_path": "C:\\ChannelEmpire\\videos\\REDCAP-D\\PENDENTE\\RedCap_V4_Pharmacy_Part1.mp4",
+      "notes": "V4.0 3D Toon · 83.7s · 3 Loops · Horror Mix (-14 LUFS)"
+    },
+    {
+      "id": "rcd-2026-11-20-0856",
+      "channel_code": "REDCAP-D",
+      "channel_name": "Redcap Days",
+      "handle": "@redcap.days",
+      "date": "2026-11-20",
+      "time": "08:56",
+      "title": "Day 1 Trapped Inside a 24-Hour Pharmacy — Part 2",
+      "status": "postado",
+      "platform": "TikTok",
+      "zernio_post_id": "6aff62a66de7c300abf48a2b",
+      "local_path": "C:\\ChannelEmpire\\videos\\REDCAP-D\\PENDENTE\\RedCap_V4_Pharmacy_Part2.mp4",
+      "notes": "V4.0 3D Toon · 93.5s · 3 Loops · Horror Mix (-14 LUFS)"
+    },
+    {
+      "id": "rcd-2026-11-20-1355",
+      "channel_code": "REDCAP-D",
+      "channel_name": "Redcap Days",
+      "handle": "@redcap.days",
+      "date": "2026-11-20",
+      "time": "13:55",
+      "title": "Trapped Inside a Blacked-Out Subway Tunnel — Part 1",
+      "status": "postado",
+      "platform": "TikTok",
+      "zernio_post_id": "6aff67e58faabe42d0bfc118",
+      "local_path": "C:\\ChannelEmpire\\videos\\REDCAP-D\\PENDENTE\\RedCap_V4_Subway_Part1.mp4",
+      "notes": "V4.0 3D Toon · 99.9s · 3 Loops · Horror Mix (-14 LUFS)"
+    },
+    {
+      "id": "rcd-2026-11-20-1855",
+      "channel_code": "REDCAP-D",
+      "channel_name": "Redcap Days",
+      "handle": "@redcap.days",
+      "date": "2026-11-20",
+      "time": "18:55",
+      "title": "Trapped Inside a Blacked-Out Subway Tunnel — Part 2",
+      "status": "postado",
+      "platform": "TikTok",
+      "zernio_post_id": "6aff6bd85505b29c90ad4425",
+      "local_path": "C:\\ChannelEmpire\\videos\\REDCAP-D\\PENDENTE\\RedCap_V4_Subway_Part2.mp4",
+      "notes": "V4.0 3D Toon · 98.1s · 3 Loops · Horror Mix (-14 LUFS)"
+    },
+    {
+      "id": "6b016f02a984039e34d0a85a",
+      "channel_code": "REDCAP-D",
+      "channel_name": "Redcap Days",
+      "handle": "@redcap.days",
+      "date": "2026-11-21",
+      "time": "08:55",
+      "title": "If you dug a giant hole in your backyard and filled it with ...",
+      "status": "postado",
+      "platform": "Tiktok",
+      "zernio_post_id": "6b016f02a984039e34d0a85a",
+      "local_path": "C:\\Estudio\\redcap-studio\\saida",
+      "notes": "Publicado via Zernio"
+    },
+    {
+      "id": "ybi-2026-11-21-0900",
+      "channel_code": "REDCAP-D",
+      "channel_name": "Redcap Days",
+      "handle": "@redcap.days",
+      "date": "2026-11-21",
+      "time": "09:00",
+      "title": "How a Backyard Swimming Pool Really Stays Underground",
+      "status": "agendado",
+      "platform": "TikTok",
+      "zernio_post_id": "6b016f02a984039e34d0a85a",
+      "local_path": "C:\\Estudio\\youbuiltit-3d\\out\\YouBuiltIt_Pilot01_BackyardPool.mp4",
+      "notes": "YouBuiltIt 3D Cutaway · >62s · RTX 4050 (-14 LUFS)"
+    },
+    {
+      "id": "6b0179e16f2b06fd9d5a6f2b",
+      "channel_code": "REDCAP-D",
+      "channel_name": "Redcap Days",
+      "handle": "@redcap.days",
+      "date": "2026-11-21",
+      "time": "13:55",
+      "title": "What would happen if you buried a sealed concrete box in you...",
+      "status": "postado",
+      "platform": "Tiktok",
+      "zernio_post_id": "6b0179e16f2b06fd9d5a6f2b",
+      "local_path": "C:\\Estudio\\redcap-studio\\saida",
+      "notes": "Publicado via Zernio"
+    },
+    {
+      "id": "ybi-2026-11-21-1400",
+      "channel_code": "REDCAP-D",
+      "channel_name": "Redcap Days",
+      "handle": "@redcap.days",
+      "date": "2026-11-21",
+      "time": "14:00",
+      "title": "How a Septic Tank & Leach Field Actually Work Underground",
+      "status": "agendado",
+      "platform": "TikTok",
+      "zernio_post_id": "6b0179e16f2b06fd9d5a6f2b",
+      "local_path": "C:\\Estudio\\youbuiltit-3d\\out\\YouBuiltIt_Ep02_SepticTank.mp4",
+      "notes": "YouBuiltIt 3D Cutaway · >62s · RTX 4050 (-14 LUFS)"
+    },
+    {
+      "id": "6b0179f049f3ceade1352ba0",
+      "channel_code": "REDCAP-D",
+      "channel_name": "Redcap Days",
+      "handle": "@redcap.days",
+      "date": "2026-11-21",
+      "time": "18:56",
+      "title": "Why pooling rainwater beside your house can crack a solid co...",
+      "status": "postado",
+      "platform": "Tiktok",
+      "zernio_post_id": "6b0179f049f3ceade1352ba0",
+      "local_path": "C:\\Estudio\\redcap-studio\\saida",
+      "notes": "Publicado via Zernio"
+    },
+    {
+      "id": "ybi-2026-11-21-1900",
+      "channel_code": "REDCAP-D",
+      "channel_name": "Redcap Days",
+      "handle": "@redcap.days",
+      "date": "2026-11-21",
+      "time": "19:00",
+      "title": "How a French Drain & Sump Pump Keep Basements From Cracking",
+      "status": "agendado",
+      "platform": "TikTok",
+      "zernio_post_id": "6b0179f049f3ceade1352ba0",
+      "local_path": "C:\\Estudio\\youbuiltit-3d\\out\\YouBuiltIt_Ep03_BasementFrenchDrain.mp4",
+      "notes": "YouBuiltIt 3D Cutaway · >62s · RTX 4050 (-14 LUFS)"
+    },
+    {
+      "id": "6b01ba2b442640fa909c6367",
+      "channel_code": "REDCAP-D",
+      "channel_name": "Redcap Days",
+      "handle": "@redcap.days",
+      "date": "2026-11-22",
+      "time": "08:56",
+      "title": "Why can't a surface pump suck water up from deeper than 33 f...",
+      "status": "postado",
+      "platform": "Tiktok",
+      "zernio_post_id": "6b01ba2b442640fa909c6367",
+      "local_path": "C:\\Estudio\\redcap-studio\\saida",
+      "notes": "Publicado via Zernio"
+    },
+    {
+      "id": "ybi-2026-11-22-0900",
+      "channel_code": "REDCAP-D",
+      "channel_name": "Redcap Days",
+      "handle": "@redcap.days",
+      "date": "2026-11-22",
+      "time": "09:00",
+      "title": "How a Deep Backyard Water Well & Submersible Pump Actually Work",
+      "status": "agendado",
+      "platform": "TikTok",
+      "zernio_post_id": "6b01ba2b442640fa909c6367",
+      "local_path": "C:\\Estudio\\youbuiltit-3d\\out\\YouBuiltIt_Ep04_WaterWell.mp4",
+      "notes": "YouBuiltIt 3D Cutaway · >62s · RTX 4050 (-14 LUFS)"
+    },
+    {
+      "id": "6b01ba33442640fa909c639b",
+      "channel_code": "REDCAP-D",
+      "channel_name": "Redcap Days",
+      "handle": "@redcap.days",
+      "date": "2026-11-22",
+      "time": "13:55",
+      "title": "What happens if you bury open metal air ducts in your backya...",
+      "status": "postado",
+      "platform": "Tiktok",
+      "zernio_post_id": "6b01ba33442640fa909c639b",
+      "local_path": "C:\\Estudio\\redcap-studio\\saida",
+      "notes": "Publicado via Zernio"
+    },
+    {
+      "id": "ybi-2026-11-22-1400",
+      "channel_code": "REDCAP-D",
+      "channel_name": "Redcap Days",
+      "handle": "@redcap.days",
+      "date": "2026-11-22",
+      "time": "14:00",
+      "title": "How Underground Geothermal Loops Heat & Cool a House All Year",
+      "status": "agendado",
+      "platform": "TikTok",
+      "zernio_post_id": "6b01ba33442640fa909c639b",
+      "local_path": "C:\\Estudio\\youbuiltit-3d\\out\\YouBuiltIt_Ep05_GeothermalLoop.mp4",
+      "notes": "YouBuiltIt 3D Cutaway · >62s · RTX 4050 (-14 LUFS)"
+    },
+    {
+      "id": "6b01ba3d23a3c7e83384f779",
+      "channel_code": "REDCAP-D",
+      "channel_name": "Redcap Days",
+      "handle": "@redcap.days",
+      "date": "2026-11-22",
+      "time": "18:55",
+      "title": "Why stacking a solid brick wall against a sloped backyard hi...",
+      "status": "postado",
+      "platform": "Tiktok",
+      "zernio_post_id": "6b01ba3d23a3c7e83384f779",
+      "local_path": "C:\\Estudio\\redcap-studio\\saida",
+      "notes": "Publicado via Zernio"
+    },
+    {
+      "id": "ybi-2026-11-22-1900",
+      "channel_code": "REDCAP-D",
+      "channel_name": "Redcap Days",
+      "handle": "@redcap.days",
+      "date": "2026-11-22",
+      "time": "19:00",
+      "title": "How an Engineered Retaining Wall Holds Back Tons of Wet Earth",
+      "status": "agendado",
+      "platform": "TikTok",
+      "zernio_post_id": "6b01ba3d23a3c7e83384f779",
+      "local_path": "C:\\Estudio\\youbuiltit-3d\\out\\YouBuiltIt_Ep06_RetainingWall.mp4",
+      "notes": "YouBuiltIt 3D Cutaway · >62s · RTX 4050 (-14 LUFS)"
+    },
+    {
+      "id": "6b03efc987bb0b45bbe5e32f",
+      "channel_code": "REDCAP-D",
+      "channel_name": "Redcap Days",
+      "handle": "@redcap.days",
+      "date": "2026-11-23",
+      "time": "08:55",
+      "title": "She sold her old Civic for $4,800 cash — then her forgotten ...",
+      "status": "postado",
+      "platform": "Tiktok",
+      "zernio_post_id": "6b03efc987bb0b45bbe5e32f",
+      "local_path": "C:\\Estudio\\redcap-studio\\saida",
+      "notes": "Publicado via Zernio"
+    },
+    {
+      "id": "ybi-2026-11-23-0900",
+      "channel_code": "REDCAP-D",
+      "channel_name": "Redcap Days",
+      "handle": "@redcap.days",
+      "date": "2026-11-23",
+      "time": "09:00",
+      "title": "She Forgot Her AirTag in the Trunk After Selling Her Car for Cash",
+      "status": "agendado",
+      "platform": "TikTok",
+      "zernio_post_id": "6b03efc987bb0b45bbe5e32f",
+      "local_path": "C:\\Estudio\\tiktok-pilots-v1\\out\\PilotB_iMessageMystery_AirTagPort.mp4",
+      "notes": "Teste A/B Slot 1 — #2 iMessage Multi-Tela (64.5s · -14 LUFS)"
+    },
+    {
+      "id": "6b03efd4a5517329e9433399",
+      "channel_code": "REDCAP-D",
+      "channel_name": "Redcap Days",
+      "handle": "@redcap.days",
+      "date": "2026-11-23",
+      "time": "13:55",
+      "title": "In 1995, Pepsi offered a $33.8M US Marine Harrier fighter je...",
+      "status": "postado",
+      "platform": "Tiktok",
+      "zernio_post_id": "6b03efd4a5517329e9433399",
+      "local_path": "C:\\Estudio\\redcap-studio\\saida",
+      "notes": "Publicado via Zernio"
+    },
+    {
+      "id": "ybi-2026-11-23-1400",
+      "channel_code": "REDCAP-D",
+      "channel_name": "Redcap Days",
+      "handle": "@redcap.days",
+      "date": "2026-11-23",
+      "time": "14:00",
+      "title": "The 21-Year-Old Who Mailed Pepsi a $700,008.50 Check for a Fighter Jet",
+      "status": "agendado",
+      "platform": "TikTok",
+      "zernio_post_id": "6b03efd4a5517329e9433399",
+      "local_path": "C:\\Estudio\\tiktok-pilots-v1\\out\\PilotA_ForensicDossier_PepsiJet.mp4",
+      "notes": "Teste A/B Slot 2 — #1 Dossiê Investigativo Real (64.5s · -14 LUFS)"
+    }
+  ],
+  "scheduled": [],
+  "published": [
+    {
+      "status": "published",
+      "caption": "In 1995, Pepsi offered a $33.8M US Marine Harrier fighter je...",
+      "platform": "tiktok",
+      "id": "6b03efd4a5517329e9433399",
+      "scheduled_for": "2026-11-23 16:55:36.778000+00:00"
+    },
+    {
+      "status": "published",
+      "caption": "She sold her old Civic for $4,800 cash — then her forgotten ...",
+      "platform": "tiktok",
+      "id": "6b03efc987bb0b45bbe5e32f",
+      "scheduled_for": "2026-11-23 11:55:25.856000+00:00"
+    },
+    {
+      "status": "published",
+      "caption": "Why stacking a solid brick wall against a sloped backyard hi...",
+      "platform": "tiktok",
+      "id": "6b01ba3d23a3c7e83384f779",
+      "scheduled_for": "2026-11-22 21:55:24.746000+00:00"
+    },
+    {
+      "status": "published",
+      "caption": "What happens if you bury open metal air ducts in your backya...",
+      "platform": "tiktok",
+      "id": "6b01ba33442640fa909c639b",
+      "scheduled_for": "2026-11-22 16:55:15.663000+00:00"
+    },
+    {
+      "status": "published",
+      "caption": "Why can't a surface pump suck water up from deeper than 33 f...",
+      "platform": "tiktok",
+      "id": "6b01ba2b442640fa909c6367",
+      "scheduled_for": "2026-11-22 11:56:06.908000+00:00"
+    },
+    {
+      "status": "published",
+      "caption": "Why pooling rainwater beside your house can crack a solid co...",
+      "platform": "tiktok",
+      "id": "6b0179f049f3ceade1352ba0",
+      "scheduled_for": "2026-11-21 21:56:03.682000+00:00"
+    },
+    {
+      "status": "published",
+      "caption": "What would happen if you buried a sealed concrete box in you...",
+      "platform": "tiktok",
+      "id": "6b0179e16f2b06fd9d5a6f2b",
+      "scheduled_for": "2026-11-21 16:55:47.643000+00:00"
+    },
+    {
+      "status": "published",
+      "caption": "If you dug a giant hole in your backyard and filled it with ...",
+      "platform": "tiktok",
+      "id": "6b016f02a984039e34d0a85a",
+      "scheduled_for": "2026-11-21 11:55:26.424000+00:00"
+    },
+    {
+      "status": "published",
+      "caption": "Day 1 Trapped on Subway Car #4 — Part 2 ⚡🧟 Comment ALCOVE or...",
+      "platform": "tiktok",
+      "id": "6aff6bd85505b29c90ad4425",
+      "scheduled_for": ""
+    },
+    {
+      "status": "published",
+      "caption": "Day 1 Trapped on Subway Car #4 — Part 1 🚇🧟 Comment TUNNEL or...",
+      "platform": "tiktok",
+      "id": "6aff67e58faabe42d0bfc118",
+      "scheduled_for": ""
+    },
+    {
+      "status": "published",
+      "caption": "Day 1 Trapped Inside a 24-Hour Pharmacy — Part 2 🪜🧟 Comment ...",
+      "platform": "tiktok",
+      "id": "6aff62a66de7c300abf48a2b",
+      "scheduled_for": ""
+    },
+    {
+      "status": "published",
+      "caption": "Day 1 Trapped Inside a 24-Hour Pharmacy — Part 1 💊🧟 Comment ...",
+      "platform": "tiktok",
+      "id": "6aff486fc4c9f7a9b28f78d9",
+      "scheduled_for": ""
+    }
+  ],
+  "local_v4_mp4s": []
+}
