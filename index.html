@@ -411,7 +411,7 @@ const niche=c=>{const a=(c.niche||'').trim().toLowerCase();if(c.code==='LUW'||/g
 const color=c=>({TSU:'#6eaff1',WADE:'#f58256',AUS:'#50bc94',TIW:'#a48aea',LUS:'#dbb46c',CMV:'#d77484',BBO:'#97b7ed',BAO:'#55c8b9',BMO:'#d6a66f'}[c.code]||'#9aabba');
 const showStatus=(s)=>{const map={production:['Em produção','green'],planned:['Planejado','gray'],launched:['Lançado','green'],complete:['Concluído','green'],entregue:['Concluído','green'],roteiro_pronto:['Roteiro pronto','blue'],na_fila:['Pendente de produção','blue'],Agendar:['Agendar','yellow'],Produzir:['Produzir','blue'],em_producao:['Em produção','violet'],publicado:['Publicado','green'],agendado:['Agendado no YouTube','yellow'],nao_publicado:['Não publicado','gray'],todo:['A fazer','yellow'],in_progress:['Em andamento','blue'],blocked:['Bloqueado','yellow'],done:['Concluída','green'],cancelled:['Cancelada','gray']};return map[s]||[String(s||'Não informado').replaceAll('_',' '),'gray']};
 const badge=(val,kind)=>{let [label,cls]=kind?[val,kind]:showStatus(val);return `<span class="badge ${cls}">${E(label)}</span>`};
-function getRows(table){return db[table]||[]};function channels(){return getRows('channels').filter(c=>c.planning_status==='production'&&channelStatus(c)!=='cancelado')};function channel(id){return getRows('channels').find(c=>c.id===id)};function metrics(c){return getRows('channel_metrics').find(m=>m.channel_id===c.id)};
+function getRows(table){return db[table]||[]};function channels(){return getRows('channels').filter(c=>['em_producao','monetizado'].includes(channelStatus(c)))};function channel(id){return getRows('channels').find(c=>c.id===id)};function metrics(c){return getRows('channel_metrics').find(m=>m.channel_id===c.id)};
 function titleText(c){return c?.name||'Canal não identificado'};
 const byChannel=id=>filter.channel==='all'||id===filter.channel;
 const byNiche=c=>filter.niche==='all'||niche(c)===filter.niche;
@@ -492,7 +492,7 @@ function openNewChannelModal(){
         <label>Nicho<input name="niche" placeholder="Ex: Engenharia 3D, GTA 6, Curiosidades"></label>
         <label>Situação<select name="lifecycle_status">
           <option value="em_producao">Em produção</option>
-          <option value="criado">Avaliação</option>
+          <option value="criado">Revisão</option>
           <option value="planejado">Planejado</option>
           <option value="monetizado">Monetizado</option>
         </select></label>
@@ -605,7 +605,7 @@ if(Array.isArray(db.channels))db.channels=db.channels.filter(c=>!canceledIds.has
 try{await ensureRedcapZernioData(false);}catch(_){}
 $('#lastSync').textContent=(warnings.length?'Dados parciais':'Atualizado')+' '+new Date().toLocaleTimeString('pt-BR');render();}
 function pageStatusOptions(){
-const lifecycle=[['planejado','Planejado'],['criado','Avaliação'],['em_producao','Em produção'],['monetizado','Monetizado'],['cancelado','Cancelado']];
+const lifecycle=[['planejado','Planejado'],['criado','Revisão'],['em_producao','Em produção'],['monetizado','Monetizado'],['cancelado','Cancelado']];
 const publication=[['publicado','Publicado'],['agendado','Agendado'],['agendar','Agendar · produção concluída'],['produzindo','Produzindo · no VidLift'],['produzir','Produzir · roteiro OK p/ edição'],['roteiro','Roteiro · pendente de roteiro']];
 const production=[['approved','Aprovados · aguardando VidLift'],['making','Na fila / em produção'],['luw_produced','Produzido · falta última renderização (LUW)'],['delivered','Render Final / Concluídos'],['scheduled','Agendados'],['published','Publicados']];
 const scripts=[['pending','Pendentes de roteiro / revisão'],['ideas','Sem roteiro · importar'],['review','Roteiro em revisão'],['approved','Roteiro aprovado'],['making','No VidLift'],['luw_produced','Produzido · falta render final (LUW)'],['delivered','Render Final / Concluído'],['scheduled','Agendado'],['published','Publicado']];
@@ -642,7 +642,7 @@ function allEvents(){return eventItems().filter(v=>filterVideo(v)&&matchStatus(v
 function calendar(){
  return (()=>{const start=addDays(today(),calendarShift),days=Array.from({length:14},(_,i)=>addDays(start,i)),chs=filteredChannels().filter(c=>channelStatus(c)!=='cancelado'&&(calendarChannelStatus==='all'||(calendarChannelStatus==='monetizado'?c.lifecycle_status==='monetizado':c.planning_status===calendarChannelStatus)));const entries=allEvents();const calendarCell=(c,d)=>{const found=entries.filter(v=>v.channel_id===c.id&&recordDate(v)===d);if(!found.length)return `<div class="cal-cell gap" title="Sem publicação cadastrada">${d===today()?'Hoje':''}</div>`;const e=found[0],st=eventStatus(e),label=st==='published'?'Publicado':st==='scheduled'?'Agendado':isLuwProducedAwaitingFinal(e)?'Produzido · Render Final':st==='overdue'?'Atrasado':st==='to-schedule'?'Agendar':st==='in-production'?'Produzindo':st==='to-produce'?'Produzir':'Roteiro';return `<button class="cal-cell filled ${st}" data-calendar-package="${E(e.id||'')}" title="Alterar status: ${E(e.title)} • ${label}"><b>${E(label)}</b><div class="cal-text">${E(e.title)}</div>${found.length>1?`<span>+${found.length-1}</span>`:''}</button>`};return `<section class="panel section"><div class="heading"><div><h2>Próximos 14 dias</h2><div class="hint">Uma linha por canal, datas reais do cadastro e publicações capturadas. Arraste horizontalmente quando necessário.</div></div><div class="segment"><button class="btn" id="prevCalendar">← 14 dias</button><button class="btn" id="todayCalendar">Hoje</button><button class="btn" id="nextCalendar">14 dias →</button></div></div><div class="legend"><span><i style="background:#27a36d"></i>Publicado</span><span><i style="background:#e0a628"></i>Agendado confirmado</span><span><i style="background:#b8c22f"></i>Agendar · produzido, falta marcar publicação</span><span><i style="background:#966ef0"></i>Produzindo · no VidLift</span><span><i style="background:#17c3e6"></i>Produzir · roteiro OK p/ edição</span><span><i style="background:#f04d8c"></i>Roteiro · pendente de roteiro</span><span><i style="background:#e04f4f"></i>Vencido</span><span><i style="background:#505762"></i>Sem título cadastrado</span></div><div class="calendar-scroll"><div class="calendar"><div class="cal-header"><div></div>${days.map(d=>`<div class="cal-h ${d===today()?'today':''}">${dayName(d)}<br><b>${dayLabel(d)}</b></div>`).join('')}</div>${chs.map(c=>`<div class="cal-row"><div class="cal-code" style="color:${color(c)}">${E(c.code)}</div>${days.map(d=>calendarCell(c,d)).join('')}</div>`).join('')||'<div class="empty">Nenhum canal neste filtro.</div>'}</div></div><p class="filter-note">Atenção: células vazias não são automaticamente atrasos. Um atraso só é marcado quando existe uma data de publicação vencida e não há confirmação de publicação.</p></section>`})();
 }
-const CHANNEL_STATUSES={planejado:'Planejado',criado:'Avaliação',avaliacao:'Avaliação',em_producao:'Produção',monetizado:'Monetizado',cancelado:'Cancelado'};
+const CHANNEL_STATUSES={planejado:'Planejado',criado:'Revisão',avaliacao:'Revisão',revisao:'Revisão',em_producao:'Produção',monetizado:'Monetizado',cancelado:'Cancelado'};
 function channelStatus(c){return c.lifecycle_status||({production:'em_producao',planned:'planejado',archived:'cancelado'}[c.planning_status]||'planejado')}
 function registrationGaps(c){const missing=[];if(!String(c.registration_email||'').trim())missing.push('E-mail de cadastro');const vault=getRows('channel_recovery_vault').find(v=>v.channel_id===c.id);if(!vault||Number(vault.code_count)!==10)missing.push('10 códigos de backup');if(!c.youtube_channel_id&&!c.youtube_url&&!c.youtube_handle)missing.push('Link/ID do YouTube');return missing}
 function registrationAlerts(){return filteredChannels().filter(c=>channelStatus(c)!=='cancelado').flatMap(c=>registrationGaps(c).map(g=>({id:'registration:'+c.id+':'+g,title:'Cadastro incompleto — '+g,description:'Preencher no cadastro do canal '+c.name+'. Os códigos de backup devem ser inseridos exclusivamente no cofre criptografado.',channel_id:c.id,status:'todo',priority:g.includes('backup')?'high':'normal',inferred:true}))).filter(a=>filter.status==='all'||filter.status==='todo'||(filter.status==='urgent'&&a.priority==='urgent'))}
@@ -1146,8 +1146,8 @@ function getShortChannels(){
  const saved=getRows('empire_service_accounts')
   .filter(x=>String(x.service_name||'').startsWith(SHORT_PREFIX))
   .map(parseShortRecord);
- const seen=new Set(saved.map(x=>(x.name||'').toLowerCase()));
- const live=(redcapZernioData?.redcap_channels||[]).filter(c=>!seen.has(String(c.name||'').toLowerCase())).map(c=>({
+ const seen=new Set(saved.flatMap(x=>[(x.name||'').toLowerCase(), (x.handle||'').toLowerCase()]).filter(Boolean));
+ const live=(redcapZernioData?.redcap_channels||[]).filter(c=>!seen.has(String(c.name||'').toLowerCase())&&!seen.has(String(c.handle||'').toLowerCase())).map(c=>({
   id:'live:'+c.id,
   isLiveSeed:true,
   code:c.code||'',
@@ -1463,7 +1463,7 @@ function renderCentralPage(){
    <div class="heading"><div><h2>🎬 YouTube Long-Form (${ytLongCount} canais)</h2><div class="hint">Apenas canais longos do YouTube — status, métricas e funil de produção</div></div><button type="button" class="btn" data-central-go="channels">Ver longos →</button></div>
    <div class="stat-row"><span>${badge('Monetizado','green')}</span><strong class="num">${ytLongByStatus.monetizado}</strong></div>
    <div class="stat-row"><span>${badge('Em produção','cyan')}</span><strong class="num">${ytLongByStatus.em_producao}</strong></div>
-   <div class="stat-row"><span>${badge('Avaliação','yellow')}</span><strong class="num">${ytLongByStatus.criado}</strong></div>
+   <div class="stat-row"><span>${badge('Revisão','yellow')}</span><strong class="num">${ytLongByStatus.criado}</strong></div>
    <div class="stat-row"><span>${badge('Planejado','gray')}</span><strong class="num">${ytLongByStatus.planejado}</strong></div>
 
    <div class="numbers" style="margin-top:16px">
@@ -1500,8 +1500,9 @@ function renderCentralPage(){
    <div class="plat-grid" style="margin-top:14px">
     ${SHORT_NETS.map(([k,label])=>{
      const cnt = allShorts.filter(x=>shortHasPlatform(x,k)).length;
+     const monCnt = allShorts.filter(x=>shortHasPlatform(x,k) && x.status==='monetizado').length;
      const chip = k==='yt_shorts'?badge('YT Shorts','red'):(k==='threads'?badge('Threads','gray'):(k==='pinterest'?badge('Pinterest','red'):socialBadge(k)));
-     return `<div class="plat-card"><span>${chip}</span><strong class="num" style="margin-top:6px">${cnt}</strong></div>`;
+     return `<div class="plat-card"><span>${chip}</span><strong class="num" style="margin-top:6px">${cnt}</strong>${monCnt?`<div class="tiny" style="color:#4ade80;margin-top:2px">${monCnt} monet.</div>`:''}</div>`;
     }).join('')}
    </div>
 
